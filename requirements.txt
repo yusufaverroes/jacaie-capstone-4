@@ -1,0 +1,11 @@
+# Streamlit Cloud (Linux, CPU) runtime deps — pinned to locally-tested versions.
+# NOTE: cloud uses plain onnxruntime (CPU). Locally we use onnxruntime-directml
+# for AMD GPU inference (see requirements-local.txt). The app auto-selects the
+# DirectML provider if present, else CPU — no code change needed.
+streamlit==1.58.0
+onnxruntime==1.24.4
+opencv-python-headless==4.13.0.92
+pillow==12.2.0
+numpy==2.4.6
+pandas==3.0.3
+plotly==6.8.0

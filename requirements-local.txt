@@ -1,0 +1,12 @@
+# Local dev/app deps (Windows, AMD GPU inference via DirectML).
+# Install into the project venv:  .venv\Scripts\python.exe -m pip install -r requirements-local.txt
+# Training uses a SEPARATE ROCm venv (C:\Users\yusuf\ml\yolo-rocm), not this file.
+streamlit==1.58.0
+onnxruntime-directml==1.24.4
+opencv-python-headless==4.13.0.92
+pillow==12.2.0
+numpy==2.4.6
+pandas==3.0.3
+plotly==6.8.0
+matplotlib==3.10.9
+pyyaml==6.0.3

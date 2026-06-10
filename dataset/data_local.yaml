@@ -1,0 +1,25 @@
+# Portable dataset config for Ultralytics YOLO.
+#
+# The 'path' key is intentionally omitted: when 'path' is absent, Ultralytics
+# resolves train/val/test relative to THIS file's directory (i.e. dataset/),
+# so the config works on any machine without editing.
+# (The original Roboflow data.yaml uses ../ paths that assume a Colab layout.)
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 13
+names:
+  0: Ayam Goreng
+  1: Capcay
+  2: Nasi
+  3: Sayur bayam
+  4: Sayur kangkung
+  5: Sayur sop
+  6: Tahu
+  7: Telur Dadar
+  8: Telur Mata Sapi
+  9: Telur Rebus
+  10: Tempe
+  11: Tumis buncis
+  12: food-z7P4

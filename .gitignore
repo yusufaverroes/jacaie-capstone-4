@@ -1,0 +1,20 @@
+
+# Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Training / eval artifacts (keep models/best.pt + best.onnx)
+runs/
+models/runs/
+dataset/datasets/
+models/_bench/
+models/_dev.onnx
+notebooks/runs/
+yolo*.pt
+
+# OS / editor
+.DS_Store
+.ipynb_checkpoints/
+*.cache
